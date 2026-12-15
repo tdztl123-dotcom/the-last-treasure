@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 1d4fefbc7b71eaf4b81c89b3b9ecc875
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - player: {fileID: 3206839924966858140, guid: 61b61a7a5d54c544284cea846c5350db, type: 3}
+  - missionPanel: {instanceID: 0}
+  - missionText: {instanceID: 0}
+  - playerAnimator: {instanceID: 0}
+  - yellowStone: {fileID: 6176987213830992654, guid: 0265873c973ec3540bd641c626e1b9a8, type: 3}
+  - redStone: {fileID: 6206205236218199341, guid: 072168f9b793c3542954da7b2a9d06da, type: 3}
+  - doorAfterRed: {fileID: 4930847955449784339, guid: 24537a595002c3c4294a5e9a889e9dbe, type: 3}
+  - heartStone: {fileID: 3374360958757468267, guid: 9b5512ab541b44343a9966614585cb30, type: 3}
+  - blueStone: {fileID: 3653639766043121922, guid: d913a9352288cee479124b1476f5e746, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
